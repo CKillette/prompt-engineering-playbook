@@ -12,7 +12,7 @@
 
 ## Improved prompt (template)
 
-```text
+````text
 Review the [LANGUAGE] code below. It is [WHAT IT DOES] and runs [WHERE: a web page / a nightly job / a CLI]. The team standard is [STYLE GUIDE OR "none"].
 
 Review it in this order and stop at the first level that has serious findings:
@@ -28,7 +28,7 @@ Code:
 ```[LANGUAGE]
 [PASTE CODE]
 ```
-```
+````
 
 ## What to check in the answer
 
