@@ -12,7 +12,7 @@
 
 ## Improved prompt (template)
 
-```text
+````text
 You write SQL for [ENGINE: SQLite / PostgreSQL / BigQuery]. Use only the tables and columns below. If something I ask for is not possible with them, say so instead of inventing a column.
 
 Schema:
@@ -33,7 +33,7 @@ Respond with:
 2. One sentence per CTE explaining what it does.
 3. Two edge cases that could make the result wrong (for example duplicate rows from a join, or months with no sales).
 4. A tiny test: 4-6 made-up rows I can insert, and the exact result you expect from them.
-```
+````
 
 ## What to check in the answer
 
